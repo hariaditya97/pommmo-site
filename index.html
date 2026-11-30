@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pommmo — Pomodoro focus made simple</title>
+  <meta name="description" content="Pommmo is a timer that helps you focus, track growth, and keep productivity simple and fun." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="pommmo — Pomodoro focus made simple" />
+  <meta property="og:description" content="Pommmo is a timer that helps you focus, track growth, and keep productivity simple and fun." />
+  <meta property="og:image" content="assets/pommmo-timer.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="pommmo — Pomodoro focus made simple" />
+  <meta name="twitter:description" content="Pommmo is a timer that helps you focus, track growth, and keep productivity simple and fun." />
+  <meta name="twitter:image" content="assets/pommmo-timer.png" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="header-lockup" aria-label="pommmo Home">
+        <div class="brand-row">
+          <img src="assets/pommmo-timer.png" alt="" class="brand-logo-img" aria-hidden="true" />
+          <span class="brand-wordmark">pommmo</span>
+        </div>
+        <p class="brand-tagline">Why Wait?</p>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Pendulum-Animated Tomato Timer -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-visual">
+          <div class="pendulum-pivot">
+            <img
+              src="assets/pommmo-timer.png"
+              alt="Pommmo tomato timer swinging like a pendulum"
+              class="hero-tomato-img"
+            />
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-headline">Pomodoro focus made simple</h1>
+          <p class="hero-subcopy">
+            Pommmo is a timer that helps you focus, track growth, and keep productivity simple and fun.
+          </p>
+          <div class="store-badges" id="download">
+            <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Download on the App Store">
+              <img src="assets/badge-appstore.png" alt="Download on the App Store" class="store-badge-img" />
+            </a>
+            <a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Get it on Google Play">
+              <img src="assets/badge-googleplay.png" alt="Get it on Google Play" class="store-badge-img" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Staggered App Screenshots Showcase -->
+    <section class="screens-section" id="features">
+      <div class="container">
+        <div class="screens-grid">
+          <article class="screen-card">
+            <h2 class="screen-caption">
+              <span>tap to focus</span>
+              <span aria-hidden="true">🎯</span>
+            </h2>
+            <img
+              src="assets/screen-focus.png"
+              alt="Pommmo focus timer screen showing 25:00"
+              class="screen-shot-img"
+            />
+          </article>
+
+          <article class="screen-card screen-card--offset">
+            <h2 class="screen-caption">
+              <span>stay in flow</span>
+              <span aria-hidden="true">🔥</span>
+            </h2>
+            <img
+              src="assets/screen-flow.png"
+              alt="Pommmo active focus session screen showing 24:55"
+              class="screen-shot-img"
+            />
+          </article>
+
+          <article class="screen-card">
+            <h2 class="screen-caption">
+              <span>day &amp; night</span>
+              <span aria-hidden="true">🌙</span>
+            </h2>
+            <img
+              src="assets/screen-night.png"
+              alt="Pommmo dark mode timer screen showing 24:55"
+              class="screen-shot-img"
+            />
+          </article>
+
+          <article class="screen-card">
+            <h2 class="screen-caption">
+              <span>set your pace</span>
+              <span aria-hidden="true">⚡</span>
+            </h2>
+            <img
+              src="assets/screen-pace.png"
+              alt="Pommmo settings screen for Focus, Short Break, Long Break, and Cycles"
+              class="screen-shot-img"
+            />
+          </article>
+
+          <article class="screen-card screen-card--offset">
+            <h2 class="screen-caption">
+              <span>your daily wins</span>
+              <span aria-hidden="true">🌟</span>
+            </h2>
+            <img
+              src="assets/screen-wins.png"
+              alt="Pommmo daily log screen showing Study and Saxophone sessions"
+              class="screen-shot-img"
+            />
+          </article>
+
+          <article class="screen-card">
+            <h2 class="screen-caption">
+              <span>see you grow</span>
+              <span aria-hidden="true">🐣</span>
+            </h2>
+            <img
+              src="assets/screen-grow.png"
+              alt="Pommmo statistics summary screen showing Today's Snapshot, This Week, and This Month"
+              class="screen-shot-img"
+            />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Wait CTA -->
+    <section class="why-wait-section">
+      <div class="container why-wait-grid">
+        <div class="why-wait-text">
+          <h2 class="why-wait-heading">Why Wait?</h2>
+          <p class="why-wait-subcopy">Start focusing now!</p>
+        </div>
+        <div class="why-wait-badges">
+          <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Download on the App Store">
+            <img src="assets/badge-appstore.png" alt="Download on the App Store" class="store-badge-img" />
+          </a>
+          <a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer" class="store-badge-link" aria-label="Get it on Google Play">
+            <img src="assets/badge-googleplay.png" alt="Get it on Google Play" class="store-badge-img" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Promo to Kyupid with Enlarged Lottie Animation -->
+    <section class="relationship-section">
+      <div class="container relationship-grid">
+        <div class="relationship-visual">
+          <div id="lottie-kyupid-duo" class="lottie-kyupid-stage" role="img" aria-label="Kyupid characters animation"></div>
+        </div>
+
+        <div class="relationship-content">
+          <h2 class="relationship-heading">In a relationship?</h2>
+          <p class="relationship-copy">
+            Try Kyupid! Share shopping lists, tasks, notes, events, routines and grow together!
+          </p>
+          <a href="https://www.kyupid.com" target="_blank" rel="noopener noreferrer" class="kyupid-inline-link" aria-label="Go to Kyupid landing page">
+            <img src="assets/kyupid-logo.png" alt="kyupid" class="kyupid-logo-inline-img" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <hr class="footer-divider" />
+      <div class="footer-grid">
+        <div>
+          <p class="footer-copyright">&copy;2026 Pommmo</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="privacy/">Privacy</a></li>
+            <li><a href="terms/">Terms and conditions</a></li>
+            <li><a href="mailto:hello@kyupid.com">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">More</h3>
+          <ul class="footer-links-list">
+            <li><a href="what-is-pomodoro/">What is pomodoro?</a></li>
+            <li><a href="how-we-used-pomodoro/">How we used pomodoro</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      if (typeof lottie !== "undefined") {
+        lottie.loadAnimation({
+          container: document.getElementById("lottie-kyupid-duo"),
+          renderer: "svg",
+          loop: true,
+          autoplay: true,
+          path: "https://lottie.host/04392a4e-1f81-4b12-b1e6-3b6df8993a94/HsSVStE5BZ.json"
+        });
+      }
+    });
+  </script>
+</body>
+</html>
